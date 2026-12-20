@@ -84,7 +84,7 @@ Attributes:
 ---
 
 ## ERD
-[EventHive ERD Diagram](YOUR_ERD_LINK_HERE)
+[EventHive ERD Diagram](https://drawsql.app/teams/walidur-tanjim/diagrams/eventhive)
 
 ---
 
