@@ -142,7 +142,7 @@ Explanation:
 ---
 
 ## Viva Video
-[EventHive Viva Video](YOUR_VIVA_VIDEO_LINK_HERE)
+[EventHive Viva Video](https://drive.google.com/drive/folders/1Q4t7vMEPGQ4-JeeQyS-jPLoXbcbtIXCM?usp=drive_link)
 
 ---
 
